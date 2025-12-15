@@ -1,0 +1,10 @@
+2025-12-13 09:05:01 INFO kani Success Read user settings
+2025-12-13 09:05:02 DEBUG kani Success User has [read, write] access
+2025-12-13 09:05:03 INFO ravi Success Logout successful
+2025-12-13 09:05:04 ERROR ramesh Failed File not found
+2025-12-13 09:05:05 INFO kani Success Profile read completed
+2025-12-13 09:05:06 WARN ravi Failed Token expired
+2025-12-13 09:05:07 DEBUG ramesh Success Background job completed
+2025-12-13 09:05:08 INFO kani Success Read permissions updated
+2025-12-13 09:05:09 ERROR kani Failed Unauthorized access attempt
+2025-12-13 09:05:10 INFO ramesh Success System health check passed

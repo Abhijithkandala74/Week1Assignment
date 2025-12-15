@@ -1,0 +1,10 @@
+2025-12-12 15:10:10 INFO kani Success Read entitlements
+2025-12-12 15:10:11 DEBUG kani Success User has [read, write] roles
+2025-12-12 15:10:12 ERROR ravi Failed Invalid password
+2025-12-12 15:10:13 INFO ravi Success Login successful
+2025-12-12 15:10:14 WARN kani Failed Session timeout
+2025-12-12 15:10:15 INFO kani Success User profile read
+2025-12-12 15:10:16 DEBUG ramesh Success Cache refreshed
+2025-12-12 15:10:17 ERROR kani Failed Database connection error
+2025-12-12 15:10:18 INFO ramesh Success Read configuration
+2025-12-12 15:10:19 DEBUG kani Success Permissions updated [read, write, execute]
